@@ -50,3 +50,11 @@ Electronic Health Record (EHR) system used by Oslo kommunale legevakt
 #### 2.16.578.1.12.4.6.1.1.2.4 CGM Vision Origo
 
 Test environment used by Oslo Origo
+
+#### 2.16.578.1.12.4.6.1.1.3 DIG Test
+
+DIG test clients. Never used with real patient data.
+
+##### 2.16.578.1.12.4.6.1.1.3.1 DIG Test - XDS document sharing
+
+Test client for document sharing (`repositoryUniqueId` for documents sent from the test page).
